@@ -16,7 +16,7 @@ This Project Revives the Old Windows 7 Online Gadgets That Discontinued in 2015 
 This Project Made by EpikmanProjects6921 Hes did all by itself To Simply Revive The Classic Internet Gadgets Working back in the day until 2015
 
 ---
-So what are you waiting for??? Get them Here! https://github.com/epikmanprojects6921/Windows7OnlineGadgetsREVIVED/releases/tag/Release.
+So what are you waiting for??? Get them Here! https://github.com/epikmanprojects6921/Windows7OnlineGadgetsREVIVED/releases/tag/Release
 
 Requirements : A Windows Sidebar From gadgetsrevived.com Windows Vista or Later just 2 Requirements for tutorial read the README.md here https://github.com/epikmanprojects6921/Windows7OnlineGadgetsREVIVED/blob/main/README.md
 
