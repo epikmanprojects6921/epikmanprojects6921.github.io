@@ -1,27 +1,3 @@
-Package: com.rpetrich.retinapad.archived
-Version: 1.3.7
-Architecture: iphoneos-arm
-Maintainer: BigBoss <bigboss@thebigboss.org>
-Installed-Size: 760
-Pre-Depends: firmware (>= 4.2), cy+model.ipad | gsc.ipad | gsc.wildcat
-Depends: mobilesubstrate (>= 0.9.5001), preferenceloader (>= 2.2.2), applist (>= 1.5.7), cydia (>= 1.1.1), curl, firmware (<< 7.0) | com.rpetrich.rocketbootstrap (>= 1.0.1), firmware (<< 7.0) | libactivator (>= 1.8.3)
-Conflicts: com.booleanmagic.fullforce
-Replaces: com.booleanmagic.fullforce
-Filename: ./debs/com.rpetrich.retinapad.archived_1.3.7.deb
-Size: 269250
-MD5sum: 3933d6298d180b55e15ea61e2551cc55
-SHA1: cd9b75a875d81cc88d39b61ae24778fab05a239b
-SHA256: beb1c298a9446aa244dbac046b11b7b3ff63f2ef906859ae3ce3d572c8015099
-Section: Tweaks
-Homepage: http://rpetri.ch/cydia/retinapad/
-Description: Archived Version of RetinaPad, Support the Developer by Donating him 2.99 or more, Original Description, Enable Retina Display for iPhone apps on iPad
-Tag: purpose::extension
-Author: Ryan Petrich <rpetrich@gmail.com>
-Dev: rpetrich
-Icon: file:///Library/RetinaPad/RetinaPadCydia.png
-Name: RetinaPad
-Sponsor: thebigboss.org <http://thebigboss.org>
-
 Package: dev.epikman6921.weatheripad
 Version: 0.11
 Architecture: iphoneos-arm
